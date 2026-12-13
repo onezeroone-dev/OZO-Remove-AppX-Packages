@@ -2,6 +2,12 @@
 
 Newest first. Use 3–6 lines per session.
 
+## 2026-12-13 Release v1.1.0 (merge-release)
+
+- Agents: consultant
+- PR #3 squash-merged to main (f246c9a); release v1.1.0: https://github.com/onezeroone-dev/OZO-Remove-AppX-Packages/releases/tag/v1.1.0. development rebuilt from main.
+- Next: the human signs and publishes 1.1.0 to the PowerShell Gallery; then the consultant verifies it.
+
 ## 2026-12-13 Third pass: the human's review (handoff)
 
 - Agents: consultant
