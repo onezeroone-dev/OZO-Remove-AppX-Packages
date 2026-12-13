@@ -2,6 +2,23 @@
 
 Newest first. Use 3–6 lines per session.
 
+## 2026-12-13 (handoff)
+
+- Agents: consultant, Pshelly, PaulBlart, Lawra, Commela, Contesta
+- PaulBlart: no critical, high or medium findings; L1 (README AllUsers install) and L2 (elevation guard in the test support file) fixed.
+- Lawra: copyright and licence wording, start year 2021 (original public commit 2021-02-25). Commela: docs pass (M3), README License and Trademarks.
+- Contesta: 59 tests green and sound; M7-M9 survived, Pshelly added tests (64, kills M7-M9). The human approved the onboarding plan (D8).
+- Next: Contesta's official re-run of 64 tests; the human reviews D2-D7, start year, exit codes 1/3010; merge-release and Gallery publish.
+## 2026-12-13
+
+- Agents: consultant, Pshelly
+- Pshelly did M2 (review) and M4 (Pester unit suite): fixed B1-B9 (see STATUS), each with a test that fails on 1.0.1; version 1.1.0, CHANGELOG row, README, SECURITY.md, PSScriptAnalyzerSettings.psd1.
+- Tests: 59 passed on 5.1 and 7; PSSA 0 findings; Test-ScriptFileInfo passes. Not committed.
+- Open questions answered conservatively in DECISIONS D2-D7, for the human to review.
+- For the human: split `-Packages "a,b"` for `-File` callers? opt-in for non-interactive use? `-AllUsers`? result objects to the pipeline? print "Processing ..." once rather than per package?
+- Next: Contesta audit, Commela (M3), Lawra (copyright line), PaulBlart.
+- Contesta audited: green, three mutants survived (M7-M9). Pshelly added 5 tests (provisioned multi-match, provisioned case, provisioned-only non-terminating read failure, `-Confirm` decline on 5.1 and 7) and retitled one; 64 passed on 5.1 and 7, each new test kills its mutant. No script change.
+
 ## 2026-12-04
 
 - Agents: consultant, Pshelly

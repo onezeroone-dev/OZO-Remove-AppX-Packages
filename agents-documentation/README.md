@@ -24,9 +24,9 @@ Approved plans are kept in [plans/](plans/), named
 ## Other project docs
 
 - [../README.md](../README.md): installation, usage, parameters and example.
-- [../CHANGELOG.md](../CHANGELOG.md): release history (1.0.0 and 1.0.1, both 2025-Feb-15).
+- [../CHANGELOG.md](../CHANGELOG.md): release history (1.0.0 and 1.0.1 on 2025-Feb-15; 1.1.0 in progress).
 - [../ozo-remove-appx-packages.ps1](../ozo-remove-appx-packages.ps1): the script, including its PSScriptInfo block (Gallery metadata) and comment-based help.
-- [../LICENSE](../LICENSE): GNU GPL version 2.
+- [../LICENSE](../LICENSE): GNU General Public License, version 2 only (GPL-2.0-only).
 
 ## Contributors
 
@@ -35,4 +35,8 @@ anyone new. Commela builds the credits in the repo's root README from this
 list, so keep it accurate and don't remove past contributors.
 
 - Claude (consultant): onboarding setup and coordination
-- Pshelly: PowerShell expert; onboarding plan
+- Pshelly: PowerShell expert; onboarding plan, code review, fixes and unit tests (1.1.0)
+- PaulBlart: security review (1.1.0)
+- Lawra: licensing review; copyright, licence and trademark wording (1.1.0)
+- Commela: comments, help and documentation (1.1.0)
+- Contesta: test audit and independent test runs
