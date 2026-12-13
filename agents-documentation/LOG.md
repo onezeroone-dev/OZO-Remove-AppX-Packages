@@ -2,6 +2,12 @@
 
 Newest first. Use 3–6 lines per session.
 
+## 2026-12-13 Third pass: the human's review (handoff)
+
+- Agents: consultant
+- The human approved D2-D7, start year 2021 and exit codes 1/3010 as recommended (D9). No code change.
+- Next: merge-release (the human asked for it after this handoff); the human signs and publishes 1.1.0.
+
 ## 2026-12-13 Second pass (handoff)
 
 - Agents: consultant, Contesta

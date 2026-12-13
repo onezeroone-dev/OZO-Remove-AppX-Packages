@@ -54,3 +54,9 @@ supersedes the old one, and note that in the old entry.
 
 - **Decision:** 2026-12-13: the human approved the onboarding plan (all unapproved plans approved, said 2026-12-13); the consultant decided open questions on the human's behalf, entries marked 'For the human to review'.
 - **Why:** the human asked for the work to go ahead on best reasoning; D2-D7 record each choice so the human can reverse any of them.
+
+## D9: The human approved D2-D7 and the copyright start year (2026-12-13)
+
+- **Decision:** The human approved every decision marked **For the human to review** (D2-D7) as recommended, including the new exit codes 1 and 3010 and the copyright start year 2021. Those entries stand as written; the "For the human to review" marks in them are now settled by this entry.
+- **Why:** The human's review, 2026-12-13.
+- **Still open (optional):** a real removal on PowerShell 7 on the lab client (D4).

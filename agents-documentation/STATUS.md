@@ -1,6 +1,8 @@
 # Status: resume here
 
-Last handoff: 2026-12-13 (consultant, with Pshelly, PaulBlart, Lawra, Commela and Contesta)
+Last handoff: 2026-12-13, third pass (consultant): the human approved every decision (D9). **Ready for merge-release**, which the human asked for right after this handoff; then the human signs and publishes 1.1.0.
+
+Earlier pass: 2026-12-13 (consultant, with Pshelly, PaulBlart, Lawra, Commela and Contesta)
 
 Version 1.1.0 is on `development`, brought to the house standard on 2026-12-13 while the human slept; the human approved the onboarding plan the same day (DECISIONS D8). Pshelly reviewed and fixed B1-B9 and wrote the Pester unit suite; PaulBlart's security review found nothing critical, high or medium, and both lows are fixed; Lawra set the copyright and licence wording; Commela did the docs pass; Contesta audited the suite. Open questions were answered with the safe, backwards-compatible choice in [DECISIONS.md](DECISIONS.md) D2-D7, each marked **For the human to review**. Nothing is published.
 
@@ -31,8 +33,8 @@ Version 1.1.0 is on `development`, brought to the house standard on 2026-12-13 w
 ## Next steps
 
 1. ~~Contesta's official re-run~~: done 2026-12-13, green and sound, 64 on 5.1 and 7 (above). The suite counts as audited for release.
-2. **The human reviews:** DECISIONS D2-D7; the copyright start year 2021 (Lawra: the original public commit is 2021-02-25); the new exit codes 1 and 3010 (1.0.1 always exited 0, so a caller that checks the exit code may now see a failure it never saw before). Also the "For the human" list in [LOG.md](LOG.md) (2026-12-13).
-3. **The human:** merge-release, then publish to the PowerShell Gallery (the human publishes).
+2. ~~The human reviews~~: done 2026-12-13, all approved as recommended (DECISIONS D9), start year 2021, exit codes 1/3010.
+3. **Merge-release when the human says so**, then the human signs and publishes 1.1.0 to the PowerShell Gallery. Ready: no code change since Contesta's run.
 
 ## Done but unverified
 
@@ -42,4 +44,4 @@ Version 1.1.0 is on `development`, brought to the house standard on 2026-12-13 w
 
 ## Open questions
 
-- D2-D7, start year 2021, exit codes 1/3010 (step 2).
+- None. Optional: a real removal on PowerShell 7 (D4).
