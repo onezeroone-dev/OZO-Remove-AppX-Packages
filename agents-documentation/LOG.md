@@ -2,13 +2,21 @@
 
 Newest first. Use 3–6 lines per session.
 
+## 2026-12-13 Second pass (handoff)
+
+- Agents: consultant, Contesta
+- Contesta's official re-run of 64: green and sound; M7, M8, M9 killed, new M14 (provisioned ShouldProcess bypassed) and M15 (-Confirm decline ignored) killed.
+- Next: the human reviews D2-D7, start year 2021, exit codes 1/3010; merge-release and Gallery publish.
+
+
 ## 2026-12-13 (handoff)
 
 - Agents: consultant, Pshelly, PaulBlart, Lawra, Commela, Contesta
 - PaulBlart: no critical, high or medium findings; L1 (README AllUsers install) and L2 (elevation guard in the test support file) fixed.
 - Lawra: copyright and licence wording, start year 2021 (original public commit 2021-02-25). Commela: docs pass (M3), README License and Trademarks.
 - Contesta: 59 tests green and sound; M7-M9 survived, Pshelly added tests (64, kills M7-M9). The human approved the onboarding plan (D8).
-- Next: Contesta's official re-run of 64 tests; the human reviews D2-D7, start year, exit codes 1/3010; merge-release and Gallery publish.
+- Contesta, official re-run: 64 passed on 5.1 and 7 (exit 0), green and sound; M7, M8, M9 now killed, new M14 and M15 killed; no survivors.
+- Next: the human reviews D2-D7, start year, exit codes 1/3010; merge-release and Gallery publish.
 ## 2026-12-13
 
 - Agents: consultant, Pshelly

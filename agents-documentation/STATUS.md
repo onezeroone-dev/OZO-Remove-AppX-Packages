@@ -23,13 +23,14 @@ Version 1.1.0 is on `development`, brought to the house standard on 2026-12-13 w
 
 ## Contesta audit, 2026-12-13
 
-- Verdict on 59 tests: **green and sound**. Pester 6.2.0, PSSA 1.25.0 (0 findings on 5.1.26100 and 7.6.11).
-- Mutants killed: M1, M2, M3, M4, M5, M6, M10, M11, M12, M13. Survived: M7 (first provisioned match only), M8 (case-sensitive DisplayName), M9 (no `-ErrorAction Stop` on `Get-AppxProvisionedPackage`).
-- Pshelly then added 5 tests (59 to 64): provisioned multi-match, provisioned case, provisioned-only non-terminating read failure, `-Confirm` decline on 5.1 and 7. Each kills its mutant on a temp copy. No script change. **Not yet re-audited.**
+- Official re-run of 64 tests, unelevated: **green and sound**. 64 passed, 0 failed, 0 skipped, exit 0 on Windows PowerShell 5.1.26100.9818 and on PowerShell 7.6.11; Pester 6.2.0.
+- The 5 new tests are not hollow. Mutants on temp copies outside the repo, run with `-ScriptPath`: M7, M8, M9 now killed (each by exactly its new test, on 5.1 and 7). M14 (provisioned `ShouldProcess` forced true) killed by 5 tests. M15 (both `ShouldProcess` calls replaced by `-not $WhatIfPreference`) killed only by the two `-Confirm` decline tests, so those aren't redundant. Unmutated control copy: 44/44 pass.
+- Survivors from the whole audit: none. Earlier kills: M1-M6, M10-M13.
+- Notes, no action needed: the `-Confirm` test counts answer echoes on standard output (console-host behaviour; if it changes, the test goes red, not falsely green). The M9 test discards the error stream with `2>$null`, but asserts on behaviour.
 
 ## Next steps
 
-1. **Contesta:** official re-run of the 64-test suite on 5.1 and 7, unelevated, with the commands above; confirm M7-M9 are now killed. Green means the suite counts as audited for release.
+1. ~~Contesta's official re-run~~: done 2026-12-13, green and sound, 64 on 5.1 and 7 (above). The suite counts as audited for release.
 2. **The human reviews:** DECISIONS D2-D7; the copyright start year 2021 (Lawra: the original public commit is 2021-02-25); the new exit codes 1 and 3010 (1.0.1 always exited 0, so a caller that checks the exit code may now see a failure it never saw before). Also the "For the human" list in [LOG.md](LOG.md) (2026-12-13).
 3. **The human:** merge-release, then publish to the PowerShell Gallery (the human publishes).
 
